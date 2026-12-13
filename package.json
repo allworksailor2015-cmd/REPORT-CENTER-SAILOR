@@ -1,0 +1,21 @@
+{
+  "name": "sailor-report-center",
+  "version": "1.0.0",
+  "description": "Sailor Report Center",
+  "author": "Rangpur Team",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win --publish never" },
+  "devDependencies": { "electron": "33.4.11", "electron-builder": "25.1.8" },
+  "build": {
+    "appId": "com.sailor.reportcenter",
+    "productName": "Sailor Report Center",
+    "files": ["main.js", "index.html", "icon.ico", "package.json"],
+    "win": { "target": ["nsis"], "icon": "icon.ico" },
+    "nsis": {
+      "oneClick": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "Sailor Report Center Setup.${ext}"
+    }
+  }
+}
