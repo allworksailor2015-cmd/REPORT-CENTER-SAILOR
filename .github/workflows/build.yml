@@ -1,4 +1,4 @@
-Iname: Build Windows App
+name: Build Windows App
 on:
   push:
   workflow_dispatch:
